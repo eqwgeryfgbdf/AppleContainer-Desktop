@@ -46,11 +46,29 @@ bash quick-test.sh --run
 
 ## Screenshots and tutorial
 
-![Overview with actual host information](docs/images/overview-en.png)
-![Container management](docs/images/containers-en.jpg)
-![Container creation controls](docs/images/create-en.png)
+Actual **1.1.0** English-interface captures, with host names masked. CLI examples use disposable containers; the cleanup screen demonstrates settings, not a completed deletion.
 
-These captures show historical 0.2.0 UI with host names masked, not a fresh 1.0 acceptance run. [Media provenance](docs/MEDIA.md). The [90-second AI tutorial](docs/video/README.md) uses real interface stills, narration and labeled explanations; it is not a continuous deployment recording.
+**Overview — actual host information and live resource usage**
+
+![Container Desk 1.1.0 overview](docs/images/overview-1.1.0-en.png)
+
+**Container management — search, selection and web-port details**
+
+![Container Desk 1.1.0 container management](docs/images/containers-1.1.0-en.png)
+
+**Create a container — local image, CPU and memory controls**
+
+![Container Desk 1.1.0 creation controls](docs/images/create-1.1.0-en.png)
+
+**CLI project sync — shared project labels appear automatically**
+
+![CLI-created project recognized in Container Desk 1.1.0](docs/images/cli-projects-1.1.0-en.png)
+
+**Automatic image cleanup — default seven-day retention and protection rules**
+
+![Seven-day image cleanup settings in Container Desk 1.1.0](docs/images/image-cleanup-1.1.0-en.png)
+
+[CLI sync and cleanup tutorial](docs/CLI_SYNC_AND_CLEANUP.md) · [Media provenance](docs/MEDIA.md). The existing [90-second AI tutorial](docs/video/README.md) uses earlier real interface stills, narration and explanations; it has not been re-recorded for 1.1.0.
 
 ## Upgrade and limits
 

@@ -1,0 +1,38 @@
+{
+  "version": "1.1.0",
+  "build": "9",
+  "capture_date": "2026-11-29",
+  "language": "en",
+  "dimensions": [
+    1320,
+    860
+  ],
+  "source": "Installed native SwiftUI app; actual engine data; opaque AX-derived host-name masks only",
+  "assets": [
+    {
+      "file": "overview-1.1.0-en.png",
+      "sha256": "9d42cda61b0fa7cf40bdddbe57a2b445828805aa7ba1246b98a9cd2daa165db4",
+      "host_name_masks": 2
+    },
+    {
+      "file": "containers-1.1.0-en.png",
+      "sha256": "2387252c1f39dd6c11b4677557da66b137ea7063c829d6d1c46782c1ee5ada14",
+      "host_name_masks": 1
+    },
+    {
+      "file": "create-1.1.0-en.png",
+      "sha256": "69dcec6c2f199048e95203c039bfea1df9d90e19e70883b2147da2747715543f",
+      "host_name_masks": 1
+    },
+    {
+      "file": "cli-projects-1.1.0-en.png",
+      "sha256": "4f4df610a2f6c7993c62feeb68ae2e2e48353422fd295fbaa25eaa632a32e269",
+      "host_name_masks": 1
+    },
+    {
+      "file": "image-cleanup-1.1.0-en.png",
+      "sha256": "78b2b1489021c41079b1b0717b278a0241f1943fc832decf0249705c271d30d6",
+      "host_name_masks": 1
+    }
+  ]
+}

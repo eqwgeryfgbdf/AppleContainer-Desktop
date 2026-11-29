@@ -20,11 +20,21 @@ try {
    const links=await page.locator('[data-download]').evaluateAll(nodes=>nodes.map(n=>n.href));
    assert(links.every(h=>h==='https://github.com/eqwgeryfgbdf/container-desk/releases/download/v1.1.0/Container-Desk-1.1.0-arm64.dmg'));
    await page.locator('[role=tab]').nth(1).click();
-   assert.match(await page.locator('#app-shot').getAttribute('src'),/containers.jpg$/);
+   assert.match(await page.locator('#app-shot').getAttribute('src'),/containers-1\.1\.0-en\.png$/);
    await page.locator('[role=tab]').nth(1).press('ArrowRight');
-   assert.match(await page.locator('#app-shot').getAttribute('src'),/create.png$/);
+   assert.match(await page.locator('#app-shot').getAttribute('src'),/create-1\.1\.0-en\.png$/);
    await page.locator('[role=tab]').nth(2).press('Home');
-   assert.match(await page.locator('#app-shot').getAttribute('src'),/overview.png$/);
+   assert.match(await page.locator('#app-shot').getAttribute('src'),/overview-1\.1\.0-en\.png$/);
+   assert.equal(await page.locator('[role=tab]').count(),5);
+   for (const [index,file] of [[3,'cli-projects-1.1.0-en.png'],[4,'image-cleanup-1.1.0-en.png']]) {
+    const tab=page.locator('[role=tab]').nth(index);await tab.click();
+    await page.locator('#app-shot').evaluate(el=>el.decode());
+    assert.equal(await page.locator('#app-shot').getAttribute('src'),'/assets/'+file);
+    assert.equal(await page.locator('#full-shot').getAttribute('href'),'/assets/'+file);
+    assert.equal(await page.locator('#shot-caption').innerText(),await tab.getAttribute('data-caption'));
+    assert(await tab.evaluate(el=>el.getBoundingClientRect().right<=innerWidth && el.getBoundingClientRect().left>=0));
+   }
+   await page.locator('[role=tab]').nth(4).press('Home');
    await page.locator('summary').first().click();
    assert(await page.locator('details').first().evaluate(n=>n.open));
    await page.locator('summary').first().click();
@@ -37,6 +47,12 @@ try {
    results.push({width,language:slug,status:'PASS'}); await page.close();
   }
  }
+ const redirects=await browser.newContext();
+ for(const [oldPath,newPath] of [['overview.png','overview-1.1.0-en.png'],['containers.jpg','containers-1.1.0-en.png'],['create.png','create-1.1.0-en.png']]){
+  const response=await redirects.request.get(base+'/assets/'+oldPath,{maxRedirects:0});
+  assert.equal(response.status(),301);assert(new URL(response.headers().location,base).pathname.endsWith('/'+newPath));
+ }
+ await redirects.close();
  const noJS=await browser.newPage({javaScriptEnabled:false,viewport:{width:390,height:844}});
  await noJS.goto(base+'/');assert(await noJS.locator('h1').isVisible());assert(await noJS.locator('[data-download]').nth(1).isVisible());await noJS.close();
  const page=await browser.newPage(); const missing=await page.goto(base+'/not-a-page');assert.equal(missing.status(),404);await page.close();

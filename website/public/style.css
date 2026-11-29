@@ -69,3 +69,9 @@
 .locale-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:25px}.locale-actions .button{font-size:16px;padding:12px 18px;min-height:48px;border:0;cursor:pointer}
 .locale-actions .locale-stay{background:#e7edf5;color:#253a54;box-shadow:none}.locale-dialog .locale-note{font-size:13px;margin-top:20px;color:#6b7787}
 @media(max-width:400px){.locale-dialog{padding:24px}.locale-actions{flex-direction:column}.locale-actions .button{width:100%}}
+
+/* 1.1.0: five screenshot tabs remain reachable on compact screens. */
+.shot-tabs{flex-wrap:wrap;justify-content:center;max-width:100%;border-radius:24px}
+.screenshot-shell img{aspect-ratio:1320/860}
+.shot-caption{max-width:760px;margin:18px auto 0;font-size:17px;line-height:1.7;color:#35465b}
+@media(max-width:760px){.shot-tabs{border-radius:18px}.shot-tabs button{flex:0 1 auto}.shot-caption{font-size:15px;margin-top:15px}}

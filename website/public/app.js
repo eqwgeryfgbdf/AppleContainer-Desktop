@@ -34,6 +34,7 @@ function selectTab(tab) {
   tabs.forEach(item => { item.setAttribute('aria-selected', String(item === tab)); item.tabIndex = item === tab ? 0 : -1; });
   shot.src = tab.dataset.src;
   shot.alt = tab.dataset.alt;
+  document.getElementById('shot-caption').textContent = tab.dataset.caption;
   document.getElementById('full-shot').href = tab.dataset.src;
   document.getElementById('shot-panel').setAttribute('aria-labelledby', tab.id);
   // Only animate the decoded, most recently selected image; never delay selection.

@@ -46,11 +46,29 @@ bash quick-test.sh --run
 
 ## 截图与教程
 
-![主机信息总览](docs/images/overview-en.png)
-![容器管理](docs/images/containers-en.jpg)
-![创建容器](docs/images/create-en.png)
+以下为 **1.1.0 英文界面实机截图**，主机名已遮蔽。CLI 示例使用专属测试容器；清理画面展示设置，不代表已执行删除。
 
-截图来自历史 0.2.0，主机名已遮蔽，并非本版新验收结果。[素材来源](docs/MEDIA.md)。[90 秒 AI 教程](docs/video/README.md)使用真实界面截图、旁白与操作说明，不是连续部署录像。
+**总览：实际主机规格与实时用量**
+
+![Container Desk 1.1.0 总览](docs/images/overview-1.1.0-en.png)
+
+**容器管理：搜索、选择和网页端口信息**
+
+![Container Desk 1.1.0 容器管理](docs/images/containers-1.1.0-en.png)
+
+**创建容器：选择本机映像、设置 CPU 与内存**
+
+![Container Desk 1.1.0 创建容器设置](docs/images/create-1.1.0-en.png)
+
+**CLI 项目同步：相同项目标签自动分组，无需重新导入**
+
+![Container Desk 1.1.0 识别 CLI 创建的项目](docs/images/cli-projects-1.1.0-en.png)
+
+**映像自动清理：默认 7 天保留期和保护规则**
+
+![Container Desk 1.1.0 映像自动清理设置](docs/images/image-cleanup-1.1.0-en.png)
+
+[CLI 同步与清理教程](docs/CLI_SYNC_AND_CLEANUP.zh-Hans.md) · [素材来源](docs/MEDIA.md)。已有的 [90 秒 AI 教程](docs/video/README.md)使用较早的真实界面截图、旁白与操作说明，本次未重新录制为 1.1.0 视频。
 
 ## 升级与限制
 

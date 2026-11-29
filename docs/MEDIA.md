@@ -1,18 +1,23 @@
-# Actual app media — 0.2.0
+# Actual app media — 1.1.0
 
-README screenshots and the current release video were captured from Container Desk **0.2.0, build 5**, on the developer's own M4 Mac mini (16 GiB, macOS 26.7.1, Apple Container 1.5.0), on 2026-10-18. No second Mac was used. These are real native SwiftUI windows and disposable engine containers, not mockups or sample-mode data.
+The current README and website screenshots were captured on **2026-11-29** from the installed **Container Desk 1.1.0, build 9**, on the developer's M4 Mac mini / macOS 26.7.1 / Apple Container 1.5.0. They are actual native SwiftUI windows, in English, at **1320×860**. All three README/website languages use these same reviewed captures with localized explanations.
 
 | Asset | What it shows |
-|---|---|
-| `images/overview-en.png` | Real host specifications and one running / one stopped disposable container. |
-| `images/containers-en.jpg` | Actual search, batch controls, states and resource measurements. |
-| `images/create-en.png` | Downloaded-image selector, image metadata disclosure, CPU menu and memory slider/numeric input set to 768 MiB. Creation is cancelled after this capture. |
-| `Container-Desk-Overview-zh-Hant.mp4` in the release | Native scripted navigation, selection/filtering, expanded details, zoom, logs, file browsing, clone review, disk-usage review and download-to-configuration. 67.3 seconds, 1280×800, Traditional Chinese captions. |
+| --- | --- |
+| `images/overview-1.1.0-en.png` | Real Mac specifications and live host/container usage. Counts include the host's existing workloads and the two temporary capture containers. |
+| `images/containers-1.1.0-en.png` | Search filtered to the capture containers; one running web service selected with actual memory/CPU and a loopback published port, plus one stopped worker. |
+| `images/create-1.1.0-en.png` | A downloaded Python image selected, CPU picker and memory slider/numeric input set to 768 MiB. The creation sheet was cancelled, not submitted. |
+| `images/cli-projects-1.1.0-en.png` | Two containers created by the official CLI, carrying `com.docker.compose.project=cli-tutorial`, automatically recognized by the app. No Compose file was imported to produce this group. |
+| `images/image-cleanup-1.1.0-en.png` | Actual Settings with automatic cleanup enabled, seven-day retention, protection explanation, last scan and app version 1.1.0. No cleanup/deletion action was invoked for the screenshot. |
 
-Host-name pixels are explicitly masked in screenshots and recording. Other runtime values are retained. The macOS recording indicator may appear in the title bar. The clip is actual captured app output with caption overlays; only trailing idle footage is trimmed. It does not claim to demonstrate actual clone creation, cleanup deletion, installation, updates or registry publishing end to end. Those operations have separate tests or explicit remaining acceptance limits.
+The two capture containers reused the already downloaded `python:3.12-alpine` image. Only the web container was started (1 CPU, 256 MiB); the worker stayed stopped. Their random identifiers were scoped to this capture task. Both were removed afterward, and original container identities, states and image references were compared with the pre-capture inventory. No production workload was stopped, no image/model was downloaded and no persistent volume was created. The app's Traditional Chinese preference and empty container search were restored.
 
-Recording uses `scripts/test-ui.sh --matrix --record`; the annotator refuses a failed scenario and adds conservative privacy masks around transitions. Raw footage, raw language/theme screenshots and UI logs remain private local evidence. Only reviewed, masked screenshots and the annotated video are published.
+Host-name pixels are covered by opaque rectangles calculated from accessibility bounds. `scripts/redact-capture.swift` refuses missing masks or incompatible geometry. All other UI text, resource values and container states are unchanged screen pixels. Raw captures and accessibility metadata stay outside the repository and are removed after the redacted exports have been reviewed. The public [media manifest](images/media-1.1.0.json) records dimensions, version, mask counts and SHA-256 checksums. Website copies are byte-identical to the README assets.
 
-The three-language, light/dark, two-size matrix captures real creation sheets at 1320×860 and 1100×692. Its 170 AX/keyboard steps check navigation and reachable creation controls; visual review checks these captures for obvious clipping. It is not a full VoiceOver/contrast certification. The older `images/settings-en.jpg` is historical 0.1.2 QA evidence and is not a primary README screenshot.
+The gallery supports five mouse/keyboard-selectable tabs, localized per-image instructions, full-size image links, mobile wrapping and Reduce Motion. Versioned image filenames prevent the old 0.2.0 captures being reused from browser/CDN caches. The replaced current-gallery assets were removed after checking repository references; historical versions remain available in Git history. The three old website image URLs redirect to their replacements so existing bookmarks keep working.
 
-The video and screenshots demonstrate app workflows on this one device. They do not establish downloaded-DMG Gatekeeper, clean-install, engine-upgrade or second-device acceptance. See [current validation](RELEASE_0.2.0_VALIDATION.md).
+## Existing videos
+
+This update does **not** re-record the [90-second AI tutorial](video/README.md). That video uses earlier actual interface stills, narration and explanations. The historical 0.2.0 native walkthrough also remains historical evidence, not a 1.1.0 recording. Neither is attached to the 1.1.0 Release, whose only uploaded asset remains the DMG.
+
+Screenshots document visible interactions on this one Mac; they do not certify clean installation, Gatekeeper/notarization, second-device behavior or seven elapsed days of cleanup. See [validation](QA_RESULTS.md) and the [CLI sync / cleanup guide](CLI_SYNC_AND_CLEANUP.md).

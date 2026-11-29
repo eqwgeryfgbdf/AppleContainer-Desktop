@@ -42,11 +42,11 @@ try {
   // Rapid changes in one frame must only animate the final selected image.
   await tabs.evaluateAll(nodes => { nodes[2].click(); nodes[0].click(); nodes[1].click(); });
   await expect.poll(() => page.evaluate(() => window.motionCalls.filter(id => id === 'app-shot').length)).toBe(2);
-  await expect(page.locator('#app-shot')).toHaveAttribute('src', /containers.jpg$/);
+  await expect(page.locator('#app-shot')).toHaveAttribute('src', /containers-1\.1\.0-en\.png$/);
   await expect(tabs.nth(1)).toHaveAttribute('aria-selected', 'true');
-  await expect(page.locator('#full-shot')).toHaveAttribute('href', /containers.jpg$/);
+  await expect(page.locator('#full-shot')).toHaveAttribute('href', /containers-1\.1\.0-en\.png$/);
   await tabs.nth(1).press('End');
-  await expect(page.locator('#app-shot')).toHaveAttribute('src', /create.png$/);
+  await expect(page.locator('#app-shot')).toHaveAttribute('src', /image-cleanup-1\.1\.0-en\.png$/);
   await expect.poll(() => page.evaluate(() => window.motionCalls.filter(id => id === 'app-shot').length)).toBe(3);
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await expect.poll(() => page.evaluate(() => document.getAnimations().length)).toBe(0);

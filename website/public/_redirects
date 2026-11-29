@@ -1,0 +1,4 @@
+# Keep existing screenshot bookmarks working after the 1.1.0 media refresh.
+/assets/overview.png /assets/overview-1.1.0-en.png 301
+/assets/containers.jpg /assets/containers-1.1.0-en.png 301
+/assets/create.png /assets/create-1.1.0-en.png 301

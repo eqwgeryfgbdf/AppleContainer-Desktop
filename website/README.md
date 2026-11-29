@@ -22,7 +22,7 @@ pnpm run deploy
 
 `check:motion` verifies button hover/press feedback, decoded screenshot transitions, rapid tab changes, keyboard selection, FAQ entrance and card hover. It also switches the system reduced-motion preference at runtime and checks that animations stop. Downloads use normal links and never wait for an animation.
 
-Copy and release URLs are maintained in `scripts/build.py`. Run the build after changing copy. CSS and JavaScript are in `public/`. No external fonts, analytics, account system or runtime GitHub API dependency are used. Static media comes from the app's reviewed 0.2.0 screenshots and existing app icon; see `../docs/MEDIA.md`. No model files or installers are hosted on this website.
+Copy and release URLs are maintained in `scripts/build.py`. Run the build after changing copy. CSS and JavaScript are in `public/`. No external fonts, analytics, account system or runtime GitHub API dependency are used. Static media uses five reviewed native 1.1.0 screenshots with host-name masks and the existing app icon; see `../docs/MEDIA.md`. No model files or installers are hosted on this website.
 
 When publishing a new app release, update the release URL, version labels, requirements and notes together in the generator and link assertions in `scripts/check.mjs`. Keep preview-only features distinct from the downloadable stable version.
 
@@ -81,3 +81,9 @@ Verified locally and on the live domain: country mapping and 11 browser locale s
 All three languages now link to the 1.1.0 GitHub DMG, matching quick-start guides and three-language release notes. The download section introduces CLI project sync and seven-day image retention; an FAQ explains the grace period and protections. The existing repository URLs resolve through GitHub's rename redirect to `eqwgeryfgbdf/AppleContainer-Desktop`.
 
 Local browser checks passed all 12 language/viewport cases. Production HTML hashes match the generated files in all three languages, all nine buttons target the new installer, and the download returned HTTP 200. Cloudflare Worker version: `bb57fa61-4510-4827-88ac-80d2b49abd88`. Main-site integration and application runtime code were unchanged by this publication.
+
+## 1.1.0 screenshot refresh — 2026-11-29
+
+Five current native captures now cover Overview, Containers, Create, CLI Projects and Image Cleanup. The screenshots use the actual 1.1.0 English UI; tabs, alt text and per-image instructions are localized for all three website languages. The new CLI project was created with labels through the official CLI and detected without importing a Compose file. Cleanup is shown as configuration, not a recorded deletion.
+
+Versioned PNG filenames avoid old screenshot caches. The gallery wraps its five tabs on narrow screens, keeps full-size image links, supports arrow/Home/End keyboard navigation and honors Reduce Motion. The 12-case browser matrix and 10 motion checks passed, including the two new tabs and their captions. Website asset hashes match `docs/images/media-1.1.0.json`. The six replaced current-gallery files in docs/website were removed after confirming no remaining references or open handles; historical media remains recoverable in Git history.
