@@ -10,6 +10,8 @@ Native SwiftUI management for **Apple Container** on Apple Silicon and macOS 26+
 
 **Distribution:** ad hoc signed, without Developer ID or Apple notarization. Requires Apple Silicon and macOS 26+; testing is limited to the developer’s M4 Mac mini, macOS 26.7.1 and Apple Container 1.5.0. Second-Mac testing remains deferred. A 1.0 version number does not certify every engine version, Docker project or AI model. [Current verification and remaining limits](docs/RELEASE_1.0.0_VALIDATION.md).
 
+**New in the 1.1.0 source/local build:** [CLI project sync and default 7-day unused-image cleanup](docs/CLI_SYNC_AND_CLEANUP.md). The download above remains the published 1.0.0 release.
+
 ## Start in a few minutes
 
 1. Open the DMG, quit an existing Container Desk, and drag the new app into Applications. Approve replacement when requested. If macOS blocks opening, follow [per-app installation guidance](docs/QUICK_START.md); do not disable system protections globally.

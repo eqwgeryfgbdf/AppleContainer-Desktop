@@ -50,12 +50,19 @@ struct ResourceManagementView: View {
                 Button(s.t("deleteSelected"),role:.destructive){deleting=ResourceBatchDeletion(kind:kind,ids:selection.sorted())}
                     .disabled(selection.isEmpty || !s.canMutate)
             }
+            if kind == .image {
+                HStack {
+                    Label(s.t(s.cleanupEnabled ? "cleanupEnabled":"cleanupDisabled")+" · \(s.cleanupDays) "+s.t("cleanupDaysUnit"),systemImage:"clock.arrow.circlepath").font(.caption).foregroundStyle(.secondary)
+                    Spacer()
+                    Button(s.t("imageCleanup")){s.section="settings"}
+                }
+            }
             if kind == .image,!s.containerUpdateReceipts.isEmpty {
                 Menu(s.t("imageUpdateRollback")){ForEach(s.containerUpdateReceipts){receipt in Button(receipt.replacement+" → "+receipt.original){rollback=receipt}}}.disabled(!s.canMutate)
             }
             Table(filtered,selection:$selection) {
                 TableColumn(s.t("select")){item in SelectionCheckbox(id:item.id,label:s.t("select")+" "+item.id,selection:$selection)}.width(36)
-                TableColumn(s.t("name")){item in Label(item.id,systemImage:kind.icon).help(item.id)}.width(min:220,ideal:380)
+                TableColumn(s.t("name")){item in Label(item.id,systemImage:kind == .image && s.retentionState.pins.contains(item.id) ? "pin.fill":kind.icon).help(item.id)}.width(min:220,ideal:380)
                 TableColumn(s.t("details"),value:\.detail)
                 if kind == .image {TableColumn(s.t("imageUpdateStatus")){item in Text(s.t(s.imageUpdateStatus[item.id] ?? "imageUpdateUnchecked")).font(.caption).lineLimit(1).help(s.t(s.imageUpdateStatus[item.id] ?? "imageUpdateUnchecked"))}}
                 TableColumn(s.t(kind == .network ? "type":"size"),value:\.extra)
@@ -107,6 +114,7 @@ struct ResourceManagementView: View {
         Button(s.t("inspect")){s.inspection=InspectionTarget(kind:kind,name:id)}
         Button(s.t("copyName")){Clipboard.copy(id)}
         if kind == .image {
+            Button(s.t(s.retentionState.pins.contains(id) ? "cleanupUnpin":"cleanupPin")){s.toggleImagePin(id)}.disabled(!s.canMutate)
             Menu(s.t("imageUpdateMenu")) {
                 Button(s.t("imageUpdateDownload")){s.refreshImageVersion(id)}.disabled(id.contains("@"))
                 Button(s.t("containerUpdateApply")){updateImage=id}

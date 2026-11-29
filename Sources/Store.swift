@@ -4,6 +4,18 @@ import AppKit
 @MainActor final class Store: ObservableObject {
     @Published var host=HostInfo()
     @Published var containers:[ContainerItem]=[]
+    @Published var runtimeProjects:[RuntimeProject]=[]
+    @Published var retentionState=(try? ImageRetentionState.read()) ?? ImageRetentionState()
+    @Published var cleanupStatus="cleanupReady"
+    @Published var cleanupEnabled:Bool=UserDefaults.standard.object(forKey:"imageCleanupEnabled") as? Bool ?? true {
+        didSet {UserDefaults.standard.set(cleanupEnabled,forKey:"imageCleanupEnabled");cleanupAttempt=nil}
+    }
+    @Published var cleanupDays:Int=max(1,min(365,UserDefaults.standard.object(forKey:"imageCleanupDays") as? Int ?? 7)) {
+        didSet {UserDefaults.standard.set(cleanupDays,forKey:"imageCleanupDays");cleanupAttempt=nil}
+    }
+    var cleanupAttempt:Date?
+    var cleanupObservedReferences=Set<String>()
+    var cleanupObservedDigests=Set<String>()
     @Published var usage:[String:Usage]=[:]
     @Published var images:[ResourceItem]=[]
     @Published var imageUpdateStatus:[String:String]=[:]
@@ -91,7 +103,27 @@ import AppKit
         do {
             if version=="—" {let v=try await ProcessRunner.checked(cli,["--version"]);version=v.text.trimmingCharacters(in:.whitespacesAndNewlines)}
             let r=try await ProcessRunner.checked(cli,["list","--all","--format","json"])
-            containers=try ContainerItem.parse(r.data);connected=true;error=nil;lastRefresh=Date()
+            containers=try ContainerItem.parse(r.data)
+            runtimeProjects=try RuntimeProject.discover(r.data)
+            for row in try ResourceSafety.rows(r.data) {
+                if let c=row["configuration"] as? [String:Any],let image=c["image"] as? [String:Any] {
+                    if let ref=image["reference"] as? String{cleanupObservedReferences.insert(ImageRetentionInventory.normalized(ref))}
+                    if let digest=(image["descriptor"] as? [String:Any])?["digest"] as? String{cleanupObservedDigests.insert(digest)}
+                }
+            }
+            // Persist observed reuse immediately, including short CLI runs between hourly checks.
+            if retentionState.observations.contains(where:{ref,observation in
+                cleanupObservedReferences.contains(ImageRetentionInventory.normalized(ref)) || !observation.digests.isDisjoint(with:cleanupObservedDigests)
+            }) {
+                do {
+                    var state=try ImageRetentionState.read()
+                    state.observations=state.observations.filter{ref,observation in
+                        !cleanupObservedReferences.contains(ImageRetentionInventory.normalized(ref)) && observation.digests.isDisjoint(with:cleanupObservedDigests)
+                    }
+                    try state.save();retentionState=state
+                }catch{cleanupStatus="cleanupPaused"}
+            }
+            connected=true;error=nil;lastRefresh=Date()
             let existingIDs=Set(containers.map(\.id))
             containerHistory.record([:],at:Date(),existingIDs:existingIDs)
             previous=previous.filter { id,_ in containers.contains(where:{$0.id==id && $0.running}) }

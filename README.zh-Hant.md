@@ -10,6 +10,8 @@
 
 **發行方式：**只有 ad hoc 簽章，沒有 Developer ID 或 Apple 公證。需要 Apple Silicon、macOS 26 以上；測試僅在開發者的 M4 Mac mini、macOS 26.7.1、Apple Container 1.5.0 進行。第二台 Mac 測試仍延後。1.0 版本號不代表所有引擎、Docker 專案或模型都相容。[本版驗證與限制](docs/RELEASE_1.0.0_VALIDATION.md)。
 
+**1.1.0 原始碼／本機新版：**加入 [CLI 專案同步與預設 7 天未使用映像檔清理](docs/CLI_SYNC_AND_CLEANUP.zh-Hant.md)。上方下載連結仍為已發布的 1.0.0。
+
 ## 快速開始
 
 1. 開啟 DMG，先結束舊版 Container Desk，再拖入「應用程式」並確認取代。若被 macOS 阻擋，依[單一 App 安裝教學](docs/QUICK_START.zh-Hant.md)處理，不要全域停用安全保護。

@@ -14,17 +14,20 @@ struct ComposeProjectsView:View {
     @State private var targets:[String]=[]
     @State private var owned:[ContainerItem]=[]
     private var record:ComposeProjectRecord?{library.projects.first{$0.id==selected}}
+    private var discovered:[RuntimeProject] {s.runtimeProjects.filter{project in !library.projects.contains{$0.id==project.ownerID}}}
+    private var runtime:RuntimeProject?{discovered.first{$0.id==selected}}
     var body:some View {
         VStack(alignment:.leading,spacing:18) {
             HStack {Text(s.t("composeProjects")).font(.largeTitle).fontWeight(.semibold);Spacer();Button(s.t("dockerConvert")){converting=true}.disabled(busy);Button(s.t("composeImport"),action:choose).buttonStyle(.borderedProminent).disabled(busy)}
-            Text(s.t("composeScopeNote")).foregroundStyle(.secondary)
+            Text(s.t("projectPageDescription")).foregroundStyle(.secondary)
             if let error=failure ?? library.error {Text(error.hasPrefix("compose") ? s.t(error):error).foregroundStyle(.red).textSelection(.enabled).lineLimit(6)}
             HStack {
                 Picker(s.t("composeProject"),selection:$selected) {
                     Text(s.t("selectProject")).tag(String?.none)
                     ForEach(library.projects){Text($0.name).tag(Optional($0.id))}
+                    ForEach(discovered){Text($0.id == "standalone" ? s.t("standaloneContainers"):$0.name).tag(Optional($0.id))}
                 }.frame(maxWidth:420)
-                Button(s.t("composeValidate")){Task{await validate()}}.disabled(selected==nil || busy || !s.canMutate)
+                Button(s.t(record==nil ? "refresh":"composeValidate")){Task{if record==nil{await s.refresh()}else{await validate()}}}.disabled(busy || !s.canMutate)
                 if busy{ProgressView().controlSize(.small)}
             }
             if let plan {
@@ -46,6 +49,17 @@ struct ComposeProjectsView:View {
                 }.frame(maxHeight:145)
                 Text(s.t("composeDiscoveryNote")).font(.caption).foregroundStyle(.secondary)
                 Text(s.t("composePreviewNote")).font(.caption).foregroundStyle(.secondary)
+            } else if let runtime {
+                Label(s.t(runtime.source),systemImage:"arrow.triangle.2.circlepath").foregroundStyle(.secondary)
+                Text(s.t("projectRuntimeNote")).font(.caption).foregroundStyle(.secondary)
+                Table(runtime.containers) {
+                    TableColumn(s.t("name"),value:\.id)
+                    TableColumn(s.t("image"),value:\.image)
+                    TableColumn(s.t("status")){item in Text(s.t(item.running ? "running":"stopped"))}
+                    TableColumn(s.t("openContainer")){item in
+                        Button(s.t("openContainer")){s.selected=item.id;s.section="containers"}
+                    }.width(140)
+                }.id(runtime.id)
             } else {
                 ContentUnavailableView(s.t("composeImport"),systemImage:"square.stack.3d.up")
                     .frame(maxWidth:.infinity,maxHeight:.infinity,alignment:.center)
@@ -62,6 +76,11 @@ struct ComposeProjectsView:View {
         .sheet(isPresented:$converting,onDismiss:{if let url=converted{converted=nil;importProject(url)}}) {
             DockerMigrationView{converted=$0}.environmentObject(s)
         }
+        .task {syncSelection()}
+        .onChange(of:s.lastRefresh){_,_ in
+            library.reload();syncSelection()
+            if let record {owned=s.runtimeProjects.first(where:{$0.ownerID==record.id})?.containers ?? []}
+        }
         .onChange(of:selected){_,_ in Task{await validate()}}
         .onChange(of:s.operationRunning){_,running in if !running{Task{await refreshOwned()}}}
         .confirmationDialog(s.t(action=="up" ? "composeUp":action=="stop" ? "composeStop":"composeDown"),isPresented:Binding(get:{!action.isEmpty},set:{if !$0{action=""}}),titleVisibility:.visible) {
@@ -72,6 +91,10 @@ struct ComposeProjectsView:View {
             }
             Button(s.t("cancel"),role:.cancel){action=""}
         } message:{Text((action=="up" ? plan?.services.map(\.container) ?? []:targets).joined(separator:"\n")+"\n"+s.t(action=="up" ? "composeStartNote":"composeRetainData"))}
+    }
+    private func syncSelection() {
+        let ids=library.projects.map(\.id)+discovered.map(\.id)
+        if selected==nil || !ids.contains(selected ?? "") {selected=ids.first}
     }
     private func diagnostic(_ error:Error)->String {
         if let issue=error as? ComposeIssue {return issue.path+": "+s.t(issue.reason)}
@@ -99,7 +122,7 @@ struct ComposeProjectsView:View {
         do {let record=try library.add(url);selected=record.id;Task{await validate()}}catch{failure=diagnostic(error);plan=nil}
     }
     private func validate()async {
-        guard let record=library.projects.first(where:{$0.id==selected}) else{plan=nil;return}
+        guard let record=library.projects.first(where:{$0.id==selected}) else{plan=nil;failure=nil;owned=[];return}
         busy=true;defer{busy=false}
         do{plan=try ComposePlanner(file:URL(fileURLWithPath:record.path),projectID:record.id,volumeGiB:record.volumeGiB).plan();failure=nil}catch{plan=nil;failure=diagnostic(error)}
         await refreshOwned()

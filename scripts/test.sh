@@ -26,3 +26,6 @@ bash "$ROOT/scripts/test-huggingface.sh"
 
 # Image refresh, replacement, verification and rollback failure paths.
 bash "$ROOT/scripts/test-image-updates.sh"
+
+# CLI project discovery and conservative image-retention safety gates.
+bash "$ROOT/scripts/test-discovery-retention.sh"

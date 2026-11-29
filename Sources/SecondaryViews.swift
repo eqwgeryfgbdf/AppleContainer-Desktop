@@ -90,6 +90,7 @@ struct PreferencesView:View {
                 Picker(s.t("language"),selection:$s.language){Text(s.t("systemDefault")).tag("system");Text("English").tag("en");Text("中文（简体）").tag("zh-Hans");Text("中文（繁體）").tag("zh-Hant")}
                 Text(s.t("languageNote")).font(.caption).foregroundStyle(.secondary)
             }
+            ImageRetentionSettingsView()
             Section(s.t("about")){
                 LabeledContent(s.t("appVersion"),value:"\(Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "Development")")
                 LabeledContent(s.t("platform"),value:s.host.osVersion+" · "+(s.host.architecture ?? "—"))

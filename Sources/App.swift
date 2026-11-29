@@ -17,6 +17,7 @@ import UniformTypeIdentifiers
                     await store.start()
                     while !Task.isCancelled {
                         await core.periodic(store)
+                        await store.periodicImageCleanup()
                         try? await Task.sleep(nanoseconds:5_000_000_000)
                         await store.refresh()
                     }

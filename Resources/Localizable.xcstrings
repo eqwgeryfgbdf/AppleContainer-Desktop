@@ -15862,6 +15862,490 @@
           }
         }
       }
+    },
+    "projectLabelSource": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Synced from CLI project labels"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已从 CLI 项目标签同步"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已從 CLI 專案標籤同步"
+          }
+        }
+      }
+    },
+    "projectNetworkSource": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grouped by a shared custom network"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "依共用自定义网络分组"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "依共用自訂網路分組"
+          }
+        }
+      }
+    },
+    "projectStandaloneSource": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Containers without project labels or a custom network"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未设置项目标签或自定义网络的容器"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未設定專案標籤或自訂網路的容器"
+          }
+        }
+      }
+    },
+    "standaloneContainers": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Standalone containers"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "独立容器"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "獨立容器"
+          }
+        }
+      }
+    },
+    "projectRuntimeNote": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Live Apple Container inventory refreshes automatically. Network groups are inferred, not imported deployment definitions. Open a container to manage it; import a Compose file for project-wide deployment actions."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自动同步 Apple Container 的实时清单。网络分组属于推断，并非已导入的部署配置。打开容器即可管理；如需项目部署操作，请导入 Compose 文件。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自動同步 Apple Container 的即時清單。網路分組屬於推斷，並非已匯入的部署設定。開啟容器即可管理；如需專案部署操作，請匯入 Compose 檔案。"
+          }
+        }
+      }
+    },
+    "openContainer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open container"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开容器"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開啟容器"
+          }
+        }
+      }
+    },
+    "imageCleanup": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatic image cleanup"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "映像自动清理"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "映像檔自動清理"
+          }
+        }
+      }
+    },
+    "cleanupEnabled": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatically remove unused images"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自动移除未使用的映像"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自動移除未使用的映像檔"
+          }
+        }
+      }
+    },
+    "cleanupDisabled": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatic cleanup is off"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自动清理已关闭"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自動清理已關閉"
+          }
+        }
+      }
+    },
+    "cleanupDays": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unused retention (days)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未使用保留天数"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未使用保留天數"
+          }
+        }
+      }
+    },
+    "cleanupDaysUnit": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "days"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "天"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "天"
+          }
+        }
+      }
+    },
+    "cleanupExplanation": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Default: 7 days from first observed non-use, not image creation. Checks hourly while this app is open. Running and stopped containers, registered projects, recovery images and pinned images are protected, including digest aliases. Pin images needed outside this app. No containers, volumes or build cache are removed."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "默认从首次观测到未使用起保留 7 天，不按映像创建日期计算。App 开启时每小时检查。保护运行中及已停止容器、已登记项目、恢复及手动保留映像，包括相同摘要的别名。App 外仍需要的映像请设为保留。不删除容器、存储卷或构建缓存。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "預設從首次觀測到未使用起保留 7 天，不依映像檔建立日期計算。App 開啟時每小時檢查。保護執行中及已停止容器、已登記專案、復原及手動保留映像檔，包括相同摘要的別名。App 外仍需要的映像檔請設為保留。不刪除容器、儲存卷或建置快取。"
+          }
+        }
+      }
+    },
+    "cleanupReady": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cleanup protection is active. Newly discovered images receive a full retention period."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清理保护已启用，新发现的映像享有完整保留期。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清理保護已啟用，新發現的映像檔享有完整保留期。"
+          }
+        }
+      }
+    },
+    "cleanupPaused": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cleanup paused: inventory, project configuration, recovery history or cleanup state could not be verified. Restore readable files and check again."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清理暂停：无法验证清单、项目配置、恢复记录或清理状态。请恢复可读取的文件后重新检查。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清理暫停：無法驗證清單、專案設定、復原紀錄或清理狀態。請恢復可讀取的檔案後重新檢查。"
+          }
+        }
+      }
+    },
+    "cleanupBuilderActive": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cleanup paused while a build service is active."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "构建服务运行期间暂停清理。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "建置服務執行期間暫停清理。"
+          }
+        }
+      }
+    },
+    "cleanupLastScan": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last successful inventory scan"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上次成功扫描清单"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上次成功掃描清單"
+          }
+        }
+      }
+    },
+    "cleanupCheckNow": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check and clean eligible images now"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "立即检查并清理到期映像"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "立即檢查並清理到期映像檔"
+          }
+        }
+      }
+    },
+    "cleanupPin": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep image"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保留映像"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保留映像檔"
+          }
+        }
+      }
+    },
+    "cleanupUnpin": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop keeping image"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消保留映像"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消保留映像檔"
+          }
+        }
+      }
+    },
+    "cleanupPinned": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kept images"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保留的映像"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保留的映像檔"
+          }
+        }
+      }
+    },
+    "cleanupHistory": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recently removed images (up to 50)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最近移除的映像（最多 50 项）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最近移除的映像檔（最多 50 項）"
+          }
+        }
+      }
+    },
+    "projectPageDescription": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CLI projects sync automatically. Import a Compose file to review and deploy supported services."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CLI 项目会自动同步。导入 Compose 文件可查看并部署支持的服务。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CLI 專案會自動同步。匯入 Compose 檔案可檢視並部署支援的服務。"
+          }
+        }
+      }
     }
   },
   "version": "1.0"

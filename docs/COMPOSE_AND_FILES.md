@@ -1,6 +1,6 @@
 # Files, registries and Compose projects
 
-Current source only. The existing `v0.1.2-preview` download does not contain this increment.
+For CLI-created projects and automatic image retention in the 1.1.0 source/local build, see [CLI sync and cleanup](CLI_SYNC_AND_CLEANUP.md).
 
 ## Files
 
@@ -18,7 +18,7 @@ From **Images**, choose **Push Image**, supply a fully qualified `registry/names
 
 For existing Docker projects, use [**Convert Docker Project…**](DOCKER_CONVERSION.md) to review and normalize supported settings first.
 
-Choose **Compose Projects → Import Compose…**, select a local YAML file and review the services, actual container names, networks, volumes, mounts, commands and startup order. Import and validation do not execute the project. **Create & Start** asks for confirmation before pulling/building images or starting containers. Relative paths resolve beside the selected Compose file.
+Choose **Projects → Import Compose…**, select a local YAML file and review the services, actual container names, networks, volumes, mounts, commands and startup order. Import and validation do not execute the project. **Create & Start** asks for confirmation before pulling/building images or starting containers. Relative paths resolve beside the selected Compose file.
 
 | Supported | Scope |
 | --- | --- |

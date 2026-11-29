@@ -15,11 +15,11 @@ fi
 xcrun swiftc -swift-version 5 -parse-as-library -target arm64-apple-macos26.0 \
  -I "$MODULES" -I "$ROOT/.build/checkouts/Yams/Sources/CYaml/include" \
  "$ROOT/Sources/Models.swift" "$ROOT/Sources/HostInfo.swift" "$ROOT/Sources/ProcessRunner.swift" \
- "$ROOT/Sources/ResourceOperations.swift" "$ROOT/Sources/StreamingProcess.swift" "$ROOT/Sources/Store.swift" \
+ "$ROOT/Sources/ResourceOperations.swift" "$ROOT/Sources/StreamingProcess.swift" "$ROOT/Sources/RuntimeProjects.swift" "$ROOT/Sources/ImageRetention.swift" "$ROOT/Sources/Store.swift" \
  "$ROOT/Sources/ManagementStore.swift" "$ROOT/Sources/FileOperations.swift" "$ROOT/Sources/RegistryOperations.swift" "$ROOT/Sources/RegistryCatalog.swift" \
  "$ROOT/Sources/ContainerSnapshot.swift" "$ROOT/Sources/DeploymentSource.swift" "$ROOT/Sources/HubSearch.swift" "$ROOT/Sources/DockerComposeResolver.swift" "$ROOT/Sources/DockerProjectConverter.swift" "$ROOT/Sources/ComposePlan.swift" "$ROOT/Sources/ComposeOperations.swift" \
  "$ROOT/Sources/AIModels.swift" "$ROOT/Sources/AITransport.swift" "$ROOT/Sources/AIModelLibrary.swift" "$ROOT/Sources/AIWorkspace.swift" \
- "$ROOT/Sources/ImageUpdates.swift" "$ROOT/Sources/ImageUpdateStore.swift" \
+ "$ROOT/Sources/ImageUpdates.swift" "$ROOT/Sources/ImageUpdateStore.swift" "$ROOT/Sources/ImageRetentionStore.swift" \
  "$ROOT"/Tests/Platform/*.swift "${OBJECTS[@]}" \
  -o "$ROOT/../work/tests/PlatformTests"
 "$ROOT/../work/tests/PlatformTests" "$@"

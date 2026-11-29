@@ -13,11 +13,17 @@ struct ComposeProjectRecord:Codable,Identifiable,Equatable {
     private let file:URL
     init(file:URL?=nil) {
         self.file=file ?? FileManager.default.urls(for:.applicationSupportDirectory,in:.userDomainMask)[0].appendingPathComponent("ContainerDesk/compose-projects.json")
+        reload()
+    }
+    func reload() {
         do {
-            if FileManager.default.fileExists(atPath:self.file.path){projects=try JSONDecoder().decode([ComposeProjectRecord].self,from:Data(contentsOf:self.file))}
+            let loaded=FileManager.default.fileExists(atPath:file.path) ? try JSONDecoder().decode([ComposeProjectRecord].self,from:Data(contentsOf:file)):[]
+            guard Set(loaded.map(\.id)).count==loaded.count else{throw DeskError.message("composeLibraryFailed")}
+            projects=loaded;error=nil
         }catch{self.error="composeLibraryFailed"}
     }
     func add(_ url:URL)throws->ComposeProjectRecord {
+        reload()
         guard error==nil else{throw DeskError.message("composeLibraryFailed")}
         if let existing=projects.first(where:{$0.path==url.standardizedFileURL.path}){return existing}
         let id=UUID().uuidString.lowercased()
