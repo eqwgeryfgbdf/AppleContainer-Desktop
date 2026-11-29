@@ -75,3 +75,9 @@ The application code does not read, log, persist, or send IP addresses to a thir
 `pnpm run check:locale` covers country mapping, spoofed country-header rejection, no-store responses, method handling, static fallback, mismatch confirmation, persistence, keyboard/Escape behavior, reduced motion, 320 px screens, blocked storage, failed detection and delayed responses. Browser country scenarios use mocked recommendations; mapping tests inject Cloudflare metadata locally. Live checks verify the deployed endpoint and page flow, not physical travel from every country.
 
 Verified locally and on the live domain: country mapping and 11 browser locale scenarios passed. The actual live IP recommendation, private/no-store headers, confirmed navigation, preference persistence and existing 404 response were also checked. Deployment version: `79dcde8f-52e3-4382-a91c-62fe889001c2`.
+
+## 1.1.0 release update — 2026-11-29
+
+All three languages now link to the 1.1.0 GitHub DMG, matching quick-start guides and three-language release notes. The download section introduces CLI project sync and seven-day image retention; an FAQ explains the grace period and protections. The existing repository URLs resolve through GitHub's rename redirect to `eqwgeryfgbdf/AppleContainer-Desktop`.
+
+Local browser checks passed all 12 language/viewport cases. Production HTML hashes match the generated files in all three languages, all nine buttons target the new installer, and the download returned HTTP 200. Cloudflare Worker version: `bb57fa61-4510-4827-88ac-80d2b49abd88`. Main-site integration and application runtime code were unchanged by this publication.
