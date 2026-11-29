@@ -14,13 +14,15 @@ Three real native operation clips: open a CLI-labelled project, change retention
 
 ## Chapters
 
-00:00 Introduction  
-00:10 CLI labels  
-00:33 Project sync  
-00:55 Cleanup settings  
-01:17 Keep an image  
-01:39 Timing and protections  
+```text
+00:00 Introduction
+00:10 CLI labels
+00:33 Project sync
+00:55 Cleanup settings
+01:17 Keep an image
+01:39 Timing and protections
 02:01 Download / get started
+```
 
 ## Files
 

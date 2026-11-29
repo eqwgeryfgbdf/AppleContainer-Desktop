@@ -28,13 +28,15 @@ Guide: https://github.com/eqwgeryfgbdf/AppleContainer-Desktop/blob/main/docs/CLI
 
 ### 章節 / Chapters
 
-00:00 版本與教學介紹  
-00:10 用 CLI 標籤建立專案  
-00:33 在 App 同步並開啟容器  
-00:55 調整自動清理保留期  
-01:17 保留及取消保留映像檔  
-01:39 七天計時與保護規則  
-02:01 下載與開始使用  
+```text
+00:00 版本與教學介紹
+00:10 用 CLI 標籤建立專案
+00:33 在 App 同步並開啟容器
+00:55 調整自動清理保留期
+01:17 保留及取消保留映像檔
+01:39 七天計時與保護規則
+02:01 下載與開始使用
+```
 
 ### 標籤 / Tags
 
@@ -64,13 +66,15 @@ Guide: https://github.com/eqwgeryfgbdf/AppleContainer-Desktop/blob/main/docs/CLI
 
 ### 章節 / Chapters
 
-00:00 版本与教程介绍  
-00:10 用 CLI 标签创建项目  
-00:33 在 App 同步并打开容器  
-00:55 调整自动清理保留期  
-01:17 保留与取消保留映像  
-01:39 七天计时与保护规则  
-02:01 下载与开始使用  
+```text
+00:00 版本与教程介绍
+00:10 用 CLI 标签创建项目
+00:33 在 App 同步并打开容器
+00:55 调整自动清理保留期
+01:17 保留与取消保留映像
+01:39 七天计时与保护规则
+02:01 下载与开始使用
+```
 
 ### 標籤 / Tags
 
@@ -100,13 +104,15 @@ Guide: https://github.com/eqwgeryfgbdf/AppleContainer-Desktop/blob/main/docs/CLI
 
 ### 章節 / Chapters
 
-00:00 Introduction  
-00:10 Create a CLI-labelled project  
-00:33 Sync and open containers  
-00:55 Adjust cleanup retention  
-01:17 Keep and unkeep an image  
-01:39 Seven-day timing and protections  
-02:01 Download and get started  
+```text
+00:00 Introduction
+00:10 Create a CLI-labelled project
+00:33 Sync and open containers
+00:55 Adjust cleanup retention
+01:17 Keep and unkeep an image
+01:39 Seven-day timing and protections
+02:01 Download and get started
+```
 
 ### 標籤 / Tags
 

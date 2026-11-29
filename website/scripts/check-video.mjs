@@ -21,7 +21,8 @@ try {
   await video.evaluate(v=>v.muted=true);
   const chapter=page.locator('[data-video-time="55"]');await chapter.focus();await chapter.press('Enter');
   await page.waitForFunction(()=>{const v=document.querySelector('video');return !v.paused&&v.currentTime>=55&&v.currentTime<60});
-  await page.waitForTimeout(500);assert(await video.evaluate(v=>v.currentTime>55));
+  // Wait for decoded playback rather than assuming a fixed network buffering time.
+  await page.waitForFunction(()=>{const v=document.querySelector('video');return !v.paused&&v.currentTime>55.1&&v.currentTime<65});
   await video.evaluate(v=>v.pause());
   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
   assert(await video.evaluate(v=>v.videoWidth===1920&&v.videoHeight===1080));

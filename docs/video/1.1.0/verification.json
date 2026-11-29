@@ -28,12 +28,31 @@
     "web_layout_cases": 12,
     "web_motion_cases": 10,
     "web_locale_cases": 11,
-    "byte_ranges": "unit and local HTTP 206 checks passed"
+    "byte_ranges": "unit and local HTTP 206 checks passed",
+    "live_web_video_cases": 6,
+    "live_media_hashes": "MP4, poster and 3 VTT files match",
+    "live_ranges": "Prefix/suffix exact bytes with HTTP 206; HEAD passed"
   },
   "limitations": [
     "Own Mac only; no second-Mac test",
     "Cleanup settings demonstrated; no existing images deleted or seven wall-clock days elapsed",
     "Font loader reports local face embedding unavailable; actual Mac system fallback glyphs visually reviewed",
     "One lint warning for the same logo used in intro/outro; intentional separate scenes; no runtime/layout errors"
-  ]
+  ],
+  "native_clips": [
+    {
+      "name": "projects.mp4",
+      "sha256": "9b467d5f694b83d0250071595d954e5febd60d330e32143eebeb92fefc8158dd"
+    },
+    {
+      "name": "cleanup-settings.mp4",
+      "sha256": "60a5102f25305e287a2d0dff60337e72a2b747d6d41ed9894f5287023a162592"
+    },
+    {
+      "name": "keep-image.mp4",
+      "sha256": "e4a52385619ce5b1d77f12c158be5a6cc840e6cdade4c2fb65d63b11fabdfcaf"
+    }
+  ],
+  "cloudflare_version": "0e4fe5e3-95aa-41c6-94f2-731d1ccb849b",
+  "cleanup": "43 task-only raw/intermediate/duplicate artifacts removed; final media/source/logs retained"
 }
