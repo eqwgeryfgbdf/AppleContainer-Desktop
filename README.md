@@ -1,16 +1,16 @@
-# Container Desk 1.0.0
+# Container Desk 1.1.0
 
 [English](README.md) · [中文（繁體）](README.zh-Hant.md) · [中文（简体）](README.zh-Hans.md)
 
 Native SwiftUI management for **Apple Container** on Apple Silicon and macOS 26+. Independent open-source software, not an Apple product. The app is named **Container Desk**; the website title **Apple Container Desk** describes the engine it manages.
 
-[Download 1.0.0 DMG](https://github.com/eqwgeryfgbdf/container-desk/releases/download/v1.0.0/Container-Desk-1.0.0-arm64.dmg) · [Website](https://container.emo-lab.com/en/) · [Release notes](docs/RELEASE_NOTES_1.0.0.md) · [Quick start](docs/QUICK_START.md)
+[Download 1.1.0 DMG](https://github.com/eqwgeryfgbdf/container-desk/releases/download/v1.1.0/Container-Desk-1.1.0-arm64.dmg) · [Website](https://container.emo-lab.com/en/) · [Release notes](docs/RELEASE_NOTES_1.1.0.md) · [Quick start](docs/QUICK_START.md)
 
-1.0 consolidates the existing container-management, projects, AI/MCP and image-update workflows into one release. It includes the latest **VM + Package** icon in the installer, Dock and app sidebar, three-language documentation and the website source.
+1.1 adds CLI project discovery and seven-day image retention to the existing container-management, projects, AI/MCP and image-update workflows. It includes the latest **VM + Package** icon in the installer, Dock and app sidebar, three-language documentation and the website source.
 
-**Distribution:** ad hoc signed, without Developer ID or Apple notarization. Requires Apple Silicon and macOS 26+; testing is limited to the developer’s M4 Mac mini, macOS 26.7.1 and Apple Container 1.5.0. Second-Mac testing remains deferred. A 1.0 version number does not certify every engine version, Docker project or AI model. [Current verification and remaining limits](docs/RELEASE_1.0.0_VALIDATION.md).
+**Distribution:** ad hoc signed, without Developer ID or Apple notarization. Requires Apple Silicon and macOS 26+; testing is limited to the developer’s M4 Mac mini, macOS 26.7.1 and Apple Container 1.5.0. Second-Mac testing remains deferred. A version number does not certify every engine version, Docker project or AI model. [Current verification and remaining limits](docs/QA_RESULTS.md).
 
-**New in the 1.1.0 source/local build:** [CLI project sync and default 7-day unused-image cleanup](docs/CLI_SYNC_AND_CLEANUP.md). The download above remains the published 1.0.0 release.
+**New in 1.1.0:** [CLI project sync and default 7-day unused-image cleanup](docs/CLI_SYNC_AND_CLEANUP.md).
 
 ## Start in a few minutes
 
@@ -37,7 +37,7 @@ Native SwiftUI management for **Apple Container** on Apple Silicon and macOS 26+
 Download and inspect the script before running it:
 
 ```sh
-curl -fL https://raw.githubusercontent.com/eqwgeryfgbdf/container-desk/v1.0.0/scripts/quick-test.sh -o quick-test.sh
+curl -fL https://raw.githubusercontent.com/eqwgeryfgbdf/container-desk/v1.1.0/scripts/quick-test.sh -o quick-test.sh
 bash quick-test.sh --check
 bash quick-test.sh --run
 ```

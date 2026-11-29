@@ -1,16 +1,16 @@
-# Container Desk 1.0.0
+# Container Desk 1.1.0
 
 [English](README.md) · [中文（繁體）](README.zh-Hant.md) · [中文（简体）](README.zh-Hans.md)
 
 專為 Apple Silicon、macOS 26 以上打造的 **Apple Container 原生 SwiftUI 管理工具**。獨立開源專案，並非 Apple 官方 App。應用程式名稱為 **Container Desk**；官網標題 **Apple Container Desk** 說明其管理的引擎。
 
-[下載 1.0.0 DMG](https://github.com/eqwgeryfgbdf/container-desk/releases/download/v1.0.0/Container-Desk-1.0.0-arm64.dmg) · [官網](https://container.emo-lab.com/) · [版本說明](docs/RELEASE_NOTES_1.0.0.md) · [快速上手](docs/QUICK_START.zh-Hant.md)
+[下載 1.1.0 DMG](https://github.com/eqwgeryfgbdf/container-desk/releases/download/v1.1.0/Container-Desk-1.1.0-arm64.dmg) · [官網](https://container.emo-lab.com/) · [版本說明](docs/RELEASE_NOTES_1.1.0.md) · [快速上手](docs/QUICK_START.zh-Hant.md)
 
-1.0 整合現有容器管理、專案、AI／MCP 與映像更新功能。安裝檔、Dock 與 App 側欄統一使用最新 **VM＋套件 Logo**，並納入三語教學與官網原始碼。
+1.1 在現有容器管理、專案、AI／MCP 與映像更新功能上，新增 CLI 專案同步與 7 天映像檔清理。安裝檔、Dock 與 App 側欄統一使用最新 **VM＋套件 Logo**，並納入三語教學與官網原始碼。
 
-**發行方式：**只有 ad hoc 簽章，沒有 Developer ID 或 Apple 公證。需要 Apple Silicon、macOS 26 以上；測試僅在開發者的 M4 Mac mini、macOS 26.7.1、Apple Container 1.5.0 進行。第二台 Mac 測試仍延後。1.0 版本號不代表所有引擎、Docker 專案或模型都相容。[本版驗證與限制](docs/RELEASE_1.0.0_VALIDATION.md)。
+**發行方式：**只有 ad hoc 簽章，沒有 Developer ID 或 Apple 公證。需要 Apple Silicon、macOS 26 以上；測試僅在開發者的 M4 Mac mini、macOS 26.7.1、Apple Container 1.5.0 進行。第二台 Mac 測試仍延後。版本號不代表所有引擎、Docker 專案或模型都相容。[本版驗證與限制](docs/QA_RESULTS.md)。
 
-**1.1.0 原始碼／本機新版：**加入 [CLI 專案同步與預設 7 天未使用映像檔清理](docs/CLI_SYNC_AND_CLEANUP.zh-Hant.md)。上方下載連結仍為已發布的 1.0.0。
+**1.1.0 新功能：**加入 [CLI 專案同步與預設 7 天未使用映像檔清理](docs/CLI_SYNC_AND_CLEANUP.zh-Hant.md)。
 
 ## 快速開始
 
@@ -37,7 +37,7 @@
 先下載並檢查腳本內容，再執行：
 
 ```sh
-curl -fL https://raw.githubusercontent.com/eqwgeryfgbdf/container-desk/v1.0.0/scripts/quick-test.sh -o quick-test.sh
+curl -fL https://raw.githubusercontent.com/eqwgeryfgbdf/container-desk/v1.1.0/scripts/quick-test.sh -o quick-test.sh
 bash quick-test.sh --check
 bash quick-test.sh --run
 ```

@@ -1,15 +1,15 @@
-# Container Desk 1.0 — 快速上手
+# Container Desk 1.1.0 — 快速上手
 
 [English](QUICK_START.md) · [繁體中文](QUICK_START.zh-Hant.md) · [简体中文](QUICK_START.zh-Hans.md)
 
 ## 1. 系统要求
 
-Apple Silicon、macOS 26 及以上，另外安装 [Apple 官方 Container](https://github.com/apple/container)。仅在开发者的 M4 Mac mini／macOS 26.7.1／引擎 1.5.0 测试。[验证范围](RELEASE_1.0.0_VALIDATION.md)。
+Apple Silicon、macOS 26 及以上，另外安装 [Apple 官方 Container](https://github.com/apple/container)。仅在开发者的 M4 Mac mini／macOS 26.7.1／引擎 1.5.0 测试。[验证范围](QA_RESULTS.md)。
 
 ## 2. 安装与连接
 
-1. 从 [v1.0.0](https://github.com/eqwgeryfgbdf/container-desk/releases/tag/v1.0.0) 下载 `Container-Desk-1.0.0-arm64.dmg`。手动上传附件只有 DMG，源码归档由 GitHub 自动生成。
-2. 可运行 `shasum -a 256 Container-Desk-1.0.0-arm64.dmg`，与 Release 正文中的完整校验码比较。
+1. 从 [v1.1.0](https://github.com/eqwgeryfgbdf/container-desk/releases/tag/v1.1.0) 下载 `Container-Desk-1.1.0-arm64.dmg`。手动上传附件只有 DMG，源码归档由 GitHub 自动生成。
+2. 可运行 `shasum -a 256 Container-Desk-1.1.0-arm64.dmg`，与 Release 正文中的完整校验码比较。
 3. 退出旧 App，打开 DMG、拖入“应用程序”并确认替换；需要降版选项可先备份旧 App。不要删除引擎数据或容器。
 4. 本版仅 ad hoc 签名，尚未公证。若被 macOS 阻止，确认来源后打开“系统设置 → 隐私与安全性 → 仍要打开”，按单个 App 的提示确认。不要全局关闭 Gatekeeper。
 5. 在“容器引擎”连接已有引擎，或从支持的 Apple 官方来源安装；系统安装可能需要管理员授权。运行中的工作负载会推迟引擎更新，不要为安装 App 停止其他服务。
@@ -29,7 +29,7 @@ Apple Silicon、macOS 26 及以上，另外安装 [Apple 官方 Container](https
 先下载并阅读相同版本的脚本：
 
 ```sh
-curl -fL https://raw.githubusercontent.com/eqwgeryfgbdf/container-desk/v1.0.0/scripts/quick-test.sh -o quick-test.sh
+curl -fL https://raw.githubusercontent.com/eqwgeryfgbdf/container-desk/v1.1.0/scripts/quick-test.sh -o quick-test.sh
 bash quick-test.sh --check
 bash quick-test.sh --run
 ```

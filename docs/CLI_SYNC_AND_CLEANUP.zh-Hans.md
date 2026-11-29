@@ -2,7 +2,7 @@
 
 [English](CLI_SYNC_AND_CLEANUP.md) · [繁體中文](CLI_SYNC_AND_CLEANUP.zh-Hant.md) · [简体中文](CLI_SYNC_AND_CLEANUP.zh-Hans.md)
 
-适用于 1.1.0 源码／本机版本；已有 1.0.0 下载尚未包含这两项功能。
+适用于 [Container Desk 1.1.0](https://github.com/eqwgeryfgbdf/container-desk/releases/tag/v1.1.0)。
 
 ## CLI 创建后直接在 App 查看
 

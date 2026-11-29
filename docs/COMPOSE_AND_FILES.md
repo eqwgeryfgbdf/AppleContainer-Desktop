@@ -1,6 +1,6 @@
 # Files, registries and Compose projects
 
-For CLI-created projects and automatic image retention in the 1.1.0 source/local build, see [CLI sync and cleanup](CLI_SYNC_AND_CLEANUP.md).
+For CLI-created projects and automatic image retention in the 1.1.0 release, see [CLI sync and cleanup](CLI_SYNC_AND_CLEANUP.md).
 
 ## Files
 

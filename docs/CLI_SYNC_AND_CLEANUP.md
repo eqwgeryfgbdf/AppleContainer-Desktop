@@ -2,7 +2,7 @@
 
 [English](CLI_SYNC_AND_CLEANUP.md) · [繁體中文](CLI_SYNC_AND_CLEANUP.zh-Hant.md) · [简体中文](CLI_SYNC_AND_CLEANUP.zh-Hans.md)
 
-Available in the 1.1.0 source/local build. The existing 1.0.0 release does not include these features.
+Available in [Container Desk 1.1.0](https://github.com/eqwgeryfgbdf/container-desk/releases/tag/v1.1.0).
 
 ## CLI → app
 

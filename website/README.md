@@ -2,7 +2,7 @@
 
 Live: https://container.emo-lab.com/
 
-A three-language product website served by Cloudflare Workers Static Assets, with a small Worker endpoint for region-based language suggestions. Traditional Chinese is `/`, English `/en/`, Simplified Chinese `/zh-Hans/`. Download buttons link to the 1.0.0 ARM64 DMG on GitHub. AI/MCP and image-update workflows are included with the documented model and deployment limitations.
+A three-language product website served by Cloudflare Workers Static Assets, with a small Worker endpoint for region-based language suggestions. Traditional Chinese is `/`, English `/en/`, Simplified Chinese `/zh-Hans/`. Download buttons link to the 1.1.0 ARM64 DMG on GitHub. AI/MCP and image-update workflows are included with the documented model and deployment limitations.
 
 ## Develop and deploy
 

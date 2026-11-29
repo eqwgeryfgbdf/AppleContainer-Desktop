@@ -18,7 +18,7 @@ try {
    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'horizontal overflow');
    assert.equal(await page.locator('[data-download]').count(),3);
    const links=await page.locator('[data-download]').evaluateAll(nodes=>nodes.map(n=>n.href));
-   assert(links.every(h=>h==='https://github.com/eqwgeryfgbdf/container-desk/releases/download/v1.0.0/Container-Desk-1.0.0-arm64.dmg'));
+   assert(links.every(h=>h==='https://github.com/eqwgeryfgbdf/container-desk/releases/download/v1.1.0/Container-Desk-1.1.0-arm64.dmg'));
    await page.locator('[role=tab]').nth(1).click();
    assert.match(await page.locator('#app-shot').getAttribute('src'),/containers.jpg$/);
    await page.locator('[role=tab]').nth(1).press('ArrowRight');
