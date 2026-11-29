@@ -1,0 +1,311 @@
+{
+  "duration": 136,
+  "scenes": [
+    {
+      "start": 0,
+      "duration": 10,
+      "title": "CLI 與 App，\n在同一個工作區。",
+      "step": "CONTAINER DESK 1.1.0",
+      "kind": "intro",
+      "note": "CLI 專案同步 · 映像檔自動清理",
+      "lines": [
+        [
+          "用 Container Desk 一點一版，把命令列專案帶回 App，整理不再使用的映像檔。",
+          "用 Container Desk 一点一版，把命令行项目带回 App，整理不再使用的映像。",
+          "Container Desk 1.1 brings CLI projects into the app and helps manage unused images."
+        ]
+      ]
+    },
+    {
+      "start": 10,
+      "duration": 23,
+      "title": "同一個標籤，\n就是同一個專案。",
+      "step": "01 / CLI 建立",
+      "kind": "code",
+      "note": "指令說明 · 使用本機已下載映像檔",
+      "lines": [
+        [
+          "先確認使用 Apple Container 命令列，並已有本機映像檔。",
+          "先确认使用 Apple Container 命令行，并已有本机映像。",
+          "Use the Apple Container CLI and an image already downloaded locally."
+        ],
+        [
+          "建立容器時加入 project 標籤。同一個值，就會歸入同一個專案。",
+          "创建容器时加入 project 标签。相同的值，就会归入同一个项目。",
+          "Add the project label when creating containers. Matching values form one project."
+        ],
+        [
+          "這次只建立停止的測試容器，不會啟動虛擬機。",
+          "本次只创建停止的测试容器，不会启动虚拟机。",
+          "This demo creates stopped test containers; it does not start a VM."
+        ]
+      ]
+    },
+    {
+      "start": 33,
+      "duration": 22,
+      "title": "回到專案，\n就能接著管理。",
+      "step": "02 / 專案同步",
+      "kind": "projects",
+      "note": "1.1.0 實機錄影 · 原速",
+      "lines": [
+        [
+          "回到專案頁面，選擇 video tutorial。兩個容器已依標籤自動分組。",
+          "返回项目页面，选择 video tutorial。两个容器已按标签自动分组。",
+          "Open Projects and select video-tutorial. The two containers are grouped by their labels."
+        ],
+        [
+          "按更新，或使用 Command R。再按開啟容器，即可查看詳細資訊。",
+          "点击刷新，或使用 Command R。再点击打开容器，即可查看详细信息。",
+          "Refresh, or press Command-R. Choose Open container to inspect its details."
+        ],
+        [
+          "這是 Apple Container 的同步，不會直接接管 Docker Desktop 的容器。",
+          "这是 Apple Container 的同步，不会直接接管 Docker Desktop 的容器。",
+          "This sync uses Apple Container; it does not take over Docker Desktop containers."
+        ]
+      ]
+    },
+    {
+      "start": 55,
+      "duration": 22,
+      "title": "保留幾天，\n由你決定。",
+      "step": "03 / 自動清理設定",
+      "kind": "cleanup-settings",
+      "note": "7 → 8 → 7 天 · 未執行立即清理",
+      "lines": [
+        [
+          "在設定頁面找到自動清理。預設開啟，未使用保留期為七天。",
+          "在设置页面找到自动清理。默认开启，未使用保留期为七天。",
+          "In Settings, automatic cleanup is enabled by default with seven-day retention."
+        ],
+        [
+          "使用右側的箭頭調整天數。這裡改成八天，再還原七天。",
+          "用右侧箭头调整天数。这里改成八天，再恢复七天。",
+          "Use the arrows to adjust retention. We change seven days to eight, then restore seven."
+        ],
+        [
+          "也可以關閉自動清理。這次不按立即清理，不刪除既有映像檔。",
+          "也可以关闭自动清理。本次不点击立即清理，不删除现有映像。",
+          "You can also disable cleanup. This recording does not invoke cleanup or delete existing images."
+        ]
+      ]
+    },
+    {
+      "start": 77,
+      "duration": 22,
+      "title": "需要留下的，\n先設為保留。",
+      "step": "04 / 保留重要映像檔",
+      "kind": "keep-image",
+      "note": "示範後取消保留，還原原本狀態",
+      "lines": [
+        [
+          "在映像檔頁面搜尋，選取映像檔，再按保留映像檔。",
+          "在映像页面搜索，选择映像，再点击保留映像。",
+          "Search on the Images page, select an image, and choose Keep image."
+        ],
+        [
+          "外部腳本會用到，或只存在本機的映像檔，建議先保留。",
+          "外部脚本会用到，或只存在本机的映像，建议先保留。",
+          "Keep images needed by external scripts, especially those that exist only locally."
+        ],
+        [
+          "這次示範最後取消保留，還原原狀；取消後會重新給予完整保留期。",
+          "本次演示最后取消保留，恢复原状；取消后会重新给予完整保留期。",
+          "The demo then removes the pin to restore the original state. Unpinning starts a full retention period."
+        ]
+      ]
+    },
+    {
+      "start": 99,
+      "duration": 22,
+      "title": "七天，\n從觀測未使用起算。",
+      "step": "05 / 先理解保護規則",
+      "kind": "rules",
+      "note": "不是依映像檔建立日期立即刪除",
+      "lines": [
+        [
+          "七天從首次觀測到未使用開始計算。App 開啟時，每小時檢查一次。",
+          "七天从首次观测到未使用开始计算。App 开启时，每小时检查一次。",
+          "Seven days starts at first observed non-use. Checks run hourly while the app is open."
+        ],
+        [
+          "執行中或已停止容器、已登記專案、復原與手動保留的映像檔，都受到保護。",
+          "运行中或已停止容器、已登记项目、恢复与手动保留的映像，都受到保护。",
+          "Images used by running or stopped containers, registered projects, recovery records or pins are protected."
+        ],
+        [
+          "App 關閉時不會清理，也無法觀測外部的短暫使用。",
+          "App 关闭时不会清理，也无法观测外部的短暂使用。",
+          "Cleanup stops when the app is closed. Brief external use between observations may be missed."
+        ]
+      ]
+    },
+    {
+      "start": 121,
+      "duration": 15,
+      "title": "從官網下載，\n開始你的工作區。",
+      "step": "開始使用 / 1.1.0",
+      "kind": "outro",
+      "note": "Apple Silicon · macOS 26 以上",
+      "lines": [
+        [
+          "前往官網，下載一點一版安裝檔。詳細指令與三語教學，都在 GitHub。",
+          "前往官网，下载一点一版安装文件。详细命令和三语教程都在 GitHub。",
+          "Download version 1.1.0 from the website. Commands and guides in three languages are on GitHub."
+        ],
+        [
+          "目前採用臨時簽署，尚未經 Apple 公證。請依安裝教學操作。",
+          "目前采用临时签名，尚未经过 Apple 公证。请按安装教程操作。",
+          "The app is ad hoc signed and not Apple notarized. Follow the installation guide."
+        ]
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "start": 0.8,
+      "duration": 7.148,
+      "text": "用 Container Desk 一點一版，把命令列專案帶回 App，整理不再使用的映像檔。",
+      "zh-Hans": "用 Container Desk 一点一版，把命令行项目带回 App，整理不再使用的映像。",
+      "en": "Container Desk 1.1 brings CLI projects into the app and helps manage unused images.",
+      "audio": "voice-0-0.m4a"
+    },
+    {
+      "start": 10.8,
+      "duration": 4.815,
+      "text": "先確認使用 Apple Container 命令列，並已有本機映像檔。",
+      "zh-Hans": "先确认使用 Apple Container 命令行，并已有本机映像。",
+      "en": "Use the Apple Container CLI and an image already downloaded locally.",
+      "audio": "voice-1-0.m4a"
+    },
+    {
+      "start": 16.065,
+      "duration": 5.954,
+      "text": "建立容器時加入 project 標籤。同一個值，就會歸入同一個專案。",
+      "zh-Hans": "创建容器时加入 project 标签。相同的值，就会归入同一个项目。",
+      "en": "Add the project label when creating containers. Matching values form one project.",
+      "audio": "voice-1-1.m4a"
+    },
+    {
+      "start": 22.469,
+      "duration": 4.18,
+      "text": "這次只建立停止的測試容器，不會啟動虛擬機。",
+      "zh-Hans": "本次只创建停止的测试容器，不会启动虚拟机。",
+      "en": "This demo creates stopped test containers; it does not start a VM.",
+      "audio": "voice-1-2.m4a"
+    },
+    {
+      "start": 33.8,
+      "duration": 6.543,
+      "text": "回到專案頁面，選擇 video tutorial。兩個容器已依標籤自動分組。",
+      "zh-Hans": "返回项目页面，选择 video tutorial。两个容器已按标签自动分组。",
+      "en": "Open Projects and select video-tutorial. The two containers are grouped by their labels.",
+      "audio": "voice-2-0.m4a"
+    },
+    {
+      "start": 40.793,
+      "duration": 6.582,
+      "text": "按更新，或使用 Command R。再按開啟容器，即可查看詳細資訊。",
+      "zh-Hans": "点击刷新，或使用 Command R。再点击打开容器，即可查看详细信息。",
+      "en": "Refresh, or press Command-R. Choose Open container to inspect its details.",
+      "audio": "voice-2-1.m4a"
+    },
+    {
+      "start": 47.825,
+      "duration": 5.457,
+      "text": "這是 Apple Container 的同步，不會直接接管 Docker Desktop 的容器。",
+      "zh-Hans": "这是 Apple Container 的同步，不会直接接管 Docker Desktop 的容器。",
+      "en": "This sync uses Apple Container; it does not take over Docker Desktop containers.",
+      "audio": "voice-2-2.m4a"
+    },
+    {
+      "start": 55.8,
+      "duration": 5.825,
+      "text": "在設定頁面找到自動清理。預設開啟，未使用保留期為七天。",
+      "zh-Hans": "在设置页面找到自动清理。默认开启，未使用保留期为七天。",
+      "en": "In Settings, automatic cleanup is enabled by default with seven-day retention.",
+      "audio": "voice-3-0.m4a"
+    },
+    {
+      "start": 62.075,
+      "duration": 5.593,
+      "text": "使用右側的箭頭調整天數。這裡改成八天，再還原七天。",
+      "zh-Hans": "用右侧箭头调整天数。这里改成八天，再恢复七天。",
+      "en": "Use the arrows to adjust retention. We change seven days to eight, then restore seven.",
+      "audio": "voice-3-1.m4a"
+    },
+    {
+      "start": 68.118,
+      "duration": 5.558,
+      "text": "也可以關閉自動清理。這次不按立即清理，不刪除既有映像檔。",
+      "zh-Hans": "也可以关闭自动清理。本次不点击立即清理，不删除现有映像。",
+      "en": "You can also disable cleanup. This recording does not invoke cleanup or delete existing images.",
+      "audio": "voice-3-2.m4a"
+    },
+    {
+      "start": 77.8,
+      "duration": 5.245,
+      "text": "在映像檔頁面搜尋，選取映像檔，再按保留映像檔。",
+      "zh-Hans": "在映像页面搜索，选择映像，再点击保留映像。",
+      "en": "Search on the Images page, select an image, and choose Keep image.",
+      "audio": "voice-4-0.m4a"
+    },
+    {
+      "start": 83.495,
+      "duration": 5.244,
+      "text": "外部腳本會用到，或只存在本機的映像檔，建議先保留。",
+      "zh-Hans": "外部脚本会用到，或只存在本机的映像，建议先保留。",
+      "en": "Keep images needed by external scripts, especially those that exist only locally.",
+      "audio": "voice-4-1.m4a"
+    },
+    {
+      "start": 89.189,
+      "duration": 7.036,
+      "text": "這次示範最後取消保留，還原原狀；取消後會重新給予完整保留期。",
+      "zh-Hans": "本次演示最后取消保留，恢复原状；取消后会重新给予完整保留期。",
+      "en": "The demo then removes the pin to restore the original state. Unpinning starts a full retention period.",
+      "audio": "voice-4-2.m4a"
+    },
+    {
+      "start": 99.8,
+      "duration": 6.453,
+      "text": "七天從首次觀測到未使用開始計算。App 開啟時，每小時檢查一次。",
+      "zh-Hans": "七天从首次观测到未使用开始计算。App 开启时，每小时检查一次。",
+      "en": "Seven days starts at first observed non-use. Checks run hourly while the app is open.",
+      "audio": "voice-5-0.m4a"
+    },
+    {
+      "start": 106.703,
+      "duration": 7.14,
+      "text": "執行中或已停止容器、已登記專案、復原與手動保留的映像檔，都受到保護。",
+      "zh-Hans": "运行中或已停止容器、已登记项目、恢复与手动保留的映像，都受到保护。",
+      "en": "Images used by running or stopped containers, registered projects, recovery records or pins are protected.",
+      "audio": "voice-5-1.m4a"
+    },
+    {
+      "start": 114.293,
+      "duration": 4.297,
+      "text": "App 關閉時不會清理，也無法觀測外部的短暫使用。",
+      "zh-Hans": "App 关闭时不会清理，也无法观测外部的短暂使用。",
+      "en": "Cleanup stops when the app is closed. Brief external use between observations may be missed.",
+      "audio": "voice-5-2.m4a"
+    },
+    {
+      "start": 121.8,
+      "duration": 6.86,
+      "text": "前往官網，下載一點一版安裝檔。詳細指令與三語教學，都在 GitHub。",
+      "zh-Hans": "前往官网，下载一点一版安装文件。详细命令和三语教程都在 GitHub。",
+      "en": "Download version 1.1.0 from the website. Commands and guides in three languages are on GitHub.",
+      "audio": "voice-6-0.m4a"
+    },
+    {
+      "start": 129.11,
+      "duration": 5.745,
+      "text": "目前採用臨時簽署，尚未經 Apple 公證。請依安裝教學操作。",
+      "zh-Hans": "目前采用临时签名，尚未经过 Apple 公证。请按安装教程操作。",
+      "en": "The app is ad hoc signed and not Apple notarized. Follow the installation guide.",
+      "audio": "voice-6-1.m4a"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "app_version": "1.1.0",
+  "app_build": 9,
+  "recorded_on": "2026-11-29",
+  "duration_seconds": 136,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "sha256": "56687edc8bdf2efb0cba3df1e320063b7d697a6f8113e951f3cb97089ab0aadb",
+  "bytes": 11918666,
+  "chapters": 7,
+  "subtitle_languages": [
+    "en",
+    "zh-Hant",
+    "zh-Hans"
+  ],
+  "spoken_cues": 18,
+  "narration": "macOS Meijia system synthesized voice; no downloaded voice model",
+  "source": "Three native original-speed clips, reviewed overview still, instructional cards; opaque hostname masks; brief final holds",
+  "checks": {
+    "full_file_decode": "passed",
+    "final_privacy_ocr": "68 samples, every 2 seconds; no host-name prefix detected",
+    "native_privacy_ocr": "0.25-second samples before trailing holds; no host-name prefix detected",
+    "visual_review": "10 composition moments, final contact sheet and operation/ending frames",
+    "audio_mean_db": -16.4,
+    "audio_peak_db": -1.1,
+    "web_video_cases": 6,
+    "web_layout_cases": 12,
+    "web_motion_cases": 10,
+    "web_locale_cases": 11,
+    "byte_ranges": "unit and local HTTP 206 checks passed"
+  },
+  "limitations": [
+    "Own Mac only; no second-Mac test",
+    "Cleanup settings demonstrated; no existing images deleted or seven wall-clock days elapsed",
+    "Font loader reports local face embedding unavailable; actual Mac system fallback glyphs visually reviewed",
+    "One lint warning for the same logo used in intro/outro; intentional separate scenes; no runtime/layout errors"
+  ]
+}

@@ -68,7 +68,11 @@ Actual **1.1.0** English-interface captures, with host names masked. CLI example
 
 ![Seven-day image cleanup settings in Container Desk 1.1.0](docs/images/image-cleanup-1.1.0-en.png)
 
-[CLI sync and cleanup tutorial](docs/CLI_SYNC_AND_CLEANUP.md) · [Media provenance](docs/MEDIA.md). The existing [90-second AI tutorial](docs/video/README.md) uses earlier real interface stills, narration and explanations; it has not been re-recorded for 1.1.0.
+**New 1.1.0 tutorial (2:16): CLI project sync, automatic image cleanup and keeping important images.** Traditional Chinese narration, actual English UI and subtitles in three languages. Cleanup is demonstrated as settings, not deletion.
+
+[![Container Desk 1.1.0 tutorial](docs/video/1.1.0/poster.jpg)](https://container.emo-lab.com/en/#tutorial)
+
+[▶ Watch tutorial](https://container.emo-lab.com/en/#tutorial) · [MP4](https://container.emo-lab.com/media/Container-Desk-1.1.0-Tutorial.zh-Hant.mp4) · [字幕 / Subtitles](docs/video/1.1.0/README.md) · [CLI guide](docs/CLI_SYNC_AND_CLEANUP.md) · [Media provenance](docs/MEDIA.md)
 
 ## Upgrade and limits
 

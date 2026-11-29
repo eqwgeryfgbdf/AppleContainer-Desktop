@@ -1,4 +1,12 @@
-# Hugging Face tutorial video / 模型教學影片 / 模型教程视频
+# Tutorial videos / 教學影片 / 教程视频
+
+## Current: 1.1.0
+
+[Watch the 1.1.0 tutorial / 觀看新版教學 / 观看新版教程](1.1.0/README.md) · [Download MP4](https://container.emo-lab.com/media/Container-Desk-1.1.0-Tutorial.zh-Hant.mp4)
+
+CLI project sync, seven-day image cleanup settings and Keep image operations. 2:16, Traditional Chinese narration, three-language subtitles, actual 1.1.0 native operation clips. [Publishing titles and descriptions](1.1.0/PUBLISHING.md).
+
+## Historical: Hugging Face tutorial (0.3.0-preview)
 
 [Watch / 觀看 / 观看 (90 s, MP4)](Container-Desk-Hugging-Face.zh-Hant.mp4) · [Outline / 腳本大綱](OUTLINE.zh-Hant.md)
 
@@ -10,7 +18,7 @@ Traditional Chinese narration and on-screen guidance. Optional subtitle files: [
 
 繁体中文旁白与画面说明，另附三语字幕。使用真实搜索窗口截图配合动画；下载、部署和兼容性测试为操作说明，并非本次连续录屏。
 
-This tutorial was recorded for v0.3.0-preview; its closing download/version card is historical. Download the current 1.0.0 installer from the [release page](https://github.com/eqwgeryfgbdf/container-desk/releases/tag/v1.0.0). The VM + Package logo is included in 1.0.0. The historical v0.3.0-preview installer has not been replaced. This video does not claim Metal acceleration, MCP compatibility for the small test model, Apple notarization, or a newly completed live deployment. No model was downloaded to produce this video.
+This tutorial was recorded for v0.3.0-preview; its closing download/version card is historical. Download the current 1.1.0 installer from the [release page](https://github.com/eqwgeryfgbdf/container-desk/releases/tag/v1.1.0). The VM + Package logo is included in 1.0.0. The historical v0.3.0-preview installer has not been replaced. This video does not claim Metal acceleration, MCP compatibility for the small test model, Apple notarization, or a newly completed live deployment. No model was downloaded to produce this video.
 
 The video is documentation media, not a GitHub Release attachment. Releases remain DMG-only.
 

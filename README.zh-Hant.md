@@ -68,7 +68,11 @@ bash quick-test.sh --run
 
 ![Container Desk 1.1.0 映像檔自動清理設定](docs/images/image-cleanup-1.1.0-en.png)
 
-[CLI 同步與清理教學](docs/CLI_SYNC_AND_CLEANUP.zh-Hant.md) · [素材來源](docs/MEDIA.md)。既有的 [90 秒 AI 教學](docs/video/README.md)使用較早的實際介面截圖、旁白與操作解說，本次未重新錄製為 1.1.0 影片。
+**新版 1.1.0 教學（2:16）：CLI 專案同步、自動清理與保留重要映像檔。** 繁中旁白、英文實機介面，附三語字幕；清理章節示範設定，不執行刪除。
+
+[![Container Desk 1.1.0 tutorial](docs/video/1.1.0/poster.jpg)](https://container.emo-lab.com/#tutorial)
+
+[▶ 觀看教學](https://container.emo-lab.com/#tutorial) · [MP4](https://container.emo-lab.com/media/Container-Desk-1.1.0-Tutorial.zh-Hant.mp4) · [字幕 / Subtitles](docs/video/1.1.0/README.md) · [CLI 同步與清理教學](docs/CLI_SYNC_AND_CLEANUP.zh-Hant.md) · [素材來源](docs/MEDIA.md)
 
 ## 升級與限制
 

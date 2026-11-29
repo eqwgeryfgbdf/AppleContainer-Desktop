@@ -78,3 +78,14 @@ if (header) {
   addEventListener('scroll', updateHeader, { passive: true });
   updateHeader();
 }
+
+// Explicit chapter actions start playback; visiting the page never autoplays.
+const tutorialVideo = document.getElementById('tutorial-video');
+if (tutorialVideo) {
+  document.querySelectorAll('[data-video-time]').forEach(button => {
+    button.addEventListener('click', () => {
+      tutorialVideo.currentTime = Number(button.dataset.videoTime);
+      tutorialVideo.play().catch(() => { tutorialVideo.focus(); });
+    });
+  });
+}

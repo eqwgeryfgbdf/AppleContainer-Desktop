@@ -16,8 +16,8 @@ Host-name pixels are covered by opaque rectangles calculated from accessibility 
 
 The gallery supports five mouse/keyboard-selectable tabs, localized per-image instructions, full-size image links, mobile wrapping and Reduce Motion. Versioned image filenames prevent the old 0.2.0 captures being reused from browser/CDN caches. The replaced current-gallery assets were removed after checking repository references; historical versions remain available in Git history. The three old website image URLs redirect to their replacements so existing bookmarks keep working.
 
-## Existing videos
+## Tutorial videos
 
-This update does **not** re-record the [90-second AI tutorial](video/README.md). That video uses earlier actual interface stills, narration and explanations. The historical 0.2.0 native walkthrough also remains historical evidence, not a 1.1.0 recording. Neither is attached to the 1.1.0 Release, whose only uploaded asset remains the DMG.
+The new [1.1.0 tutorial](video/1.1.0/README.md) contains three actual native operation clips, narration, subtitles, commands and protection explanations. It shows CLI project navigation, retention adjustment and pin/unpin; it does not execute cleanup deletion. The [90-second AI tutorial](video/README.md) remains a separate historical topic. That video uses earlier actual interface stills, narration and explanations. The historical 0.2.0 native walkthrough also remains historical evidence, not a 1.1.0 recording. Neither is attached to the 1.1.0 Release, whose only uploaded asset remains the DMG.
 
 Screenshots document visible interactions on this one Mac; they do not certify clean installation, Gatekeeper/notarization, second-device behavior or seven elapsed days of cleanup. See [validation](QA_RESULTS.md) and the [CLI sync / cleanup guide](CLI_SYNC_AND_CLEANUP.md).

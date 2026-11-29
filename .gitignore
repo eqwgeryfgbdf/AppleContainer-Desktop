@@ -17,3 +17,6 @@ xcuserdata/
 
 __pycache__/
 *.pyc
+
+# Rebuildable video editor state; rendered deliverables and source are tracked.
+docs/video/1.1.0/source/.hyperframes/

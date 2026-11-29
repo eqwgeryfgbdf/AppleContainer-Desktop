@@ -7,7 +7,8 @@
     "not_found_handling": "404-page",
     "binding": "ASSETS",
     "run_worker_first": [
-      "/api/locale"
+      "/api/locale",
+      "/media/Container-Desk-1.1.0-Tutorial.zh-Hant.mp4"
     ]
   },
   "routes": [
